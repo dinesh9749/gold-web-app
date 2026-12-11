@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import './App.css';
 import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import FeatureGuard from './components/FeatureGuard';
 import { Analytics } from "@vercel/analytics/react";
+import { installGlobalTitleCase } from './utils/titleCase';
 
 // Gold Retail ERP Pages
 import Dashboard from './pages/goldRetail/Dashboard';
@@ -58,6 +59,10 @@ function DynamicIndexRedirect() {
 }
 
 function App() {
+  useEffect(() => {
+    return installGlobalTitleCase();
+  }, []);
+
   return (
     <>
       <Router>

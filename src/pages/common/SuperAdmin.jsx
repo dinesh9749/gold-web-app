@@ -563,6 +563,7 @@ export default function SuperAdmin() {
                     onChange={e => setLoginSlug(e.target.value)}
                     className="form-input"
                     placeholder="e.g. diamond"
+                    data-no-titlecase="true"
                     disabled={editingId && loginSlug === 'msgold'}
                     required
                   />

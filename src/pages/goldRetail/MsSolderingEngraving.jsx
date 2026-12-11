@@ -391,6 +391,7 @@ export default function MsSolderingEngraving() {
                   value={formData.invoiceNo || ''}
                   onChange={handleInputChange}
                   className="form-input"
+                  data-no-titlecase="true"
                   style={{ fontWeight: 700, color: 'var(--gold-300)' }}
                   required
                 />

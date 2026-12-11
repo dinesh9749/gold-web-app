@@ -128,6 +128,7 @@ export default function Login() {
               onChange={e => setLoginSlug(e.target.value)}
               className="form-input"
               placeholder="e.g. msgold, superadmin"
+              data-no-titlecase="true"
               style={{
                 background: '#ffffff',
                 borderColor: 'rgba(217, 119, 6, 0.2)',

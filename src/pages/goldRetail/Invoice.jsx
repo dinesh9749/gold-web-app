@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from "react";
 import { Printer, Save, Trash, Eye, RefreshCw, X } from "lucide-react";
 import { useOutletContext } from "react-router-dom";
@@ -710,7 +711,7 @@ const Invoice = () => {
             <div>
               <label className="form-label">Invoice Number</label>
               <input type="text" name="invoiceNo" value={invoiceData.invoiceNo}
-                onChange={handleInputChange} className="form-input" required />
+                onChange={handleInputChange} className="form-input" data-no-titlecase="true" required />
             </div>
             <div>
               <label className="form-label">Date</label>
@@ -795,7 +796,7 @@ const Invoice = () => {
                         <td style={{ padding: '4px 6px' }}>
                           <input type="text" value={item.hsnCode}
                             onChange={e => handleItemChange(index, 'hsnCode', e.target.value)}
-                            className="form-input" style={{ padding: '6px 10px', fontSize: 12, width: 60 }} />
+                            className="form-input" data-no-titlecase="true" style={{ padding: '6px 10px', fontSize: 12, width: 60 }} />
                         </td>
                         <td style={{ padding: '4px 6px' }}>
                           <input type="text" value={item.netWeight}

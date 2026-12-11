@@ -220,6 +220,7 @@ export default function Settings() {
                       onChange={e => setNextInvoiceNo(e.target.value)}
                       className="form-input"
                       placeholder="e.g. INV-1001"
+                      data-no-titlecase="true"
                       required
                     />
                   </div>
@@ -231,6 +232,7 @@ export default function Settings() {
                       onChange={e => setNextReceiptNo(e.target.value)}
                       className="form-input"
                       placeholder="e.g. REC-1001"
+                      data-no-titlecase="true"
                       required
                     />
                   </div>
@@ -280,6 +282,7 @@ export default function Settings() {
                 onChange={e => setNewStateCode(e.target.value)}
                 className="form-input"
                 placeholder="Code (e.g. TN)"
+                data-no-titlecase="true"
                 style={{ width: 90, fontSize: 12 }}
               />
               <button type="submit" disabled={addingState} className="btn-primary" style={{ padding: '6px 14px', fontSize: 12, fontWeight: 700 }}>

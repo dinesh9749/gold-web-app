@@ -647,6 +647,7 @@ export default function SilverRetailInvoice() {
                           placeholder="Tag #"
                           value={item.tagNumber} 
                           onChange={(e) => updateItemField(idx, 'tagNumber', e.target.value)}
+                          data-no-titlecase="true"
                           style={{ width: '100%', padding: '6px 6px', borderRadius: 6, border: '1px solid var(--border-default)', background: 'var(--bg-subtle)', color: 'var(--text-primary)', fontSize: 12 }}
                         />
                       </td>
@@ -693,6 +694,7 @@ export default function SilverRetailInvoice() {
                           placeholder="HSN"
                           value={item.hsn} 
                           onChange={(e) => updateItemField(idx, 'hsn', e.target.value)}
+                          data-no-titlecase="true"
                           style={{ width: '100%', padding: '6px 6px', borderRadius: 6, border: '1px solid var(--border-default)', background: 'var(--bg-subtle)', color: 'var(--text-primary)', fontSize: 12 }}
                         />
                       </td>

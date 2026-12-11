@@ -550,7 +550,7 @@ const Receipt = () => {
             <div>
               <label className="form-label">Receipt Number</label>
               <input type="text" name="receiptNo" value={receiptData.receiptNo}
-                onChange={handleInputChange} className="form-input" required />
+                onChange={handleInputChange} className="form-input" data-no-titlecase="true" required />
             </div>
             <div>
               <label className="form-label">Date</label>

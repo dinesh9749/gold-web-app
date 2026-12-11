@@ -296,6 +296,7 @@ export default function SilverStock() {
                   required
                   value={formData.tagNumber}
                   onChange={(e) => setFormData({ ...formData, tagNumber: e.target.value })}
+                  data-no-titlecase="true"
                   style={{ width: '100%', padding: '10px 12px', marginTop: 4, borderRadius: 10, border: '1px solid var(--border-default)', background: 'var(--bg-subtle)', color: '#38bdf8', fontWeight: 800 }}
                 />
               </div>
